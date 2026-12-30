@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0031-next-permutation](https://github.com/poojagour231/Data_Structure_-_Algorithm/tree/master/0031-next-permutation) |
 | [0049-group-anagrams](https://github.com/poojagour231/Data_Structure_-_Algorithm/tree/master/0049-group-anagrams) |
 | [0068-text-justification](https://github.com/poojagour231/Data_Structure_-_Algorithm/tree/master/0068-text-justification) |
+| [0088-merge-sorted-array](https://github.com/poojagour231/Data_Structure_-_Algorithm/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/poojagour231/Data_Structure_-_Algorithm/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/poojagour231/Data_Structure_-_Algorithm/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/poojagour231/Data_Structure_-_Algorithm/tree/master/0204-count-primes) |
@@ -43,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0031-next-permutation](https://github.com/poojagour231/Data_Structure_-_Algorithm/tree/master/0031-next-permutation) |
+| [0088-merge-sorted-array](https://github.com/poojagour231/Data_Structure_-_Algorithm/tree/master/0088-merge-sorted-array) |
 | [0189-rotate-array](https://github.com/poojagour231/Data_Structure_-_Algorithm/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/poojagour231/Data_Structure_-_Algorithm/tree/master/0283-move-zeroes) |
 ## Hash Table
@@ -60,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/poojagour231/Data_Structure_-_Algorithm/tree/master/0049-group-anagrams) |
+| [0088-merge-sorted-array](https://github.com/poojagour231/Data_Structure_-_Algorithm/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/poojagour231/Data_Structure_-_Algorithm/tree/master/0169-majority-element) |
 ## Counting
 |  |
